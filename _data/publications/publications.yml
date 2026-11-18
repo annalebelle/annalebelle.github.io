@@ -1,10 +1,12 @@
 featured:
+- {name: 'Palmisano et al., 2026. Neuropharmacology. The GLP-1 receptor agonist semaglutide reduces alcohol consumption and anxiety-like behaviors during withdrawal in Marchigian Sardinian alcohol-preferring rats.', url: 'https://doi.org.10.1016/j.neuropharm.2026.111240.'}
 - {name: '*Akli and *Flores-Bonilla et al., 2026. Neuroscience. Adolescent drinking causes a loss of aspartoacylase-expressing oligodendrocytes and hypomyelination of anterior cingulate and corpus callosum axons in male mice, but not females. *Authors contributed equally.', url: 'https://authors.elsevier.com/a/1nao715hTu4bVx'}
-- {name: 'Flores-Bonilla et al., 2021. Shortening time for access to alcohol drives up front-loading behavior, bringing consumption in male rats to the level of females. Biology of Sex Differences.', url: '/publications/Flores-Bonilla et al., 2021.pdf'}
-- {name: 'Flores-Bonilla and Richardson, 2020. Sex Differences in Neurobiology of Alcohol Use Disorder. Alcohol Research Current Reviews.', url: '/publications/Flores-Bonilla and Richardson, 2020. Alcohol Research Current Reviews.pdf'}
+- {name: 'Flores-Bonilla et al., 2021. Biology of Sex Differences. Shortening time for access to alcohol drives up front-loading behavior, bringing consumption in male rats to the level of females.', url: '/publications/Flores-Bonilla et al., 2021.pdf'}
+- {name: 'Flores-Bonilla and Richardson, 2020. Alcohol Research Current Reviews. Sex Differences in Neurobiology of Alcohol Use Disorder.', url: '/publications/Flores-Bonilla and Richardson, 2020. Alcohol Research Current Reviews.pdf'}
 
 
 index:
+- {name: 'Palmisano et al., 2026. The GLP-1 receptor agonist semaglutide reduces alcohol consumption and anxiety-like behaviors during withdrawal in Marchigian Sardinian alcohol-preferring rats. Neuropharmacology.', url: 'https://doi.org.10.1016/j.neuropharm.2026.111240.'}
 - {name: '*Akli and *Flores-Bonilla et al., 2026. Adolescent drinking causes a loss of aspartoacylase-expressing oligodendrocytes and hypomyelination of anterior cingulate and corpus callosum axons in male mice, but not females. Neuroscience. *Authors contributed equally.', url: 'https://authors.elsevier.com/a/1nao715hTu4bVx'}
 - {name: 'Flores-Bonilla et al., 2021. Shortening time for access to alcohol drives up front-loading behavior, bringing consumption in male rats to the level of females. Biology of Sex Differences.', url: '/publications/Flores-Bonilla et al., 2021.pdf'}
 - {name: 'Flores-Bonilla and Richardson, 2020. Sex Differences in Neurobiology of Alcohol Use Disorder. Alcohol Research Current Reviews.', url: '/publications/Flores-Bonilla and Richardson, 2020. Alcohol Research Current Reviews.pdf'}
